@@ -3279,5 +3279,22 @@
       "detail": "pdf",
       "timestamp": "2026-11-30T02:56:46Z"
     }
+  },
+  "2026-12-01": {
+    "The Telegraph": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-01T05:04:01Z"
+    },
+    "Anandabazar Patrika": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-01T05:04:10Z"
+    },
+    "The Economic Times": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-01T05:04:19Z"
+    }
   }
 }
