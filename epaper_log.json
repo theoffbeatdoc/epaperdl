@@ -3352,17 +3352,17 @@
     "The Telegraph": {
       "status": "pending",
       "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-04T19:53:34Z"
+      "timestamp": "2026-12-05T02:39:35Z"
     },
     "Anandabazar Patrika": {
       "status": "pending",
       "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-04T19:53:35Z"
+      "timestamp": "2026-12-05T02:39:36Z"
     },
     "The Economic Times": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-04T19:53:36Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-05T02:39:45Z"
     }
   }
 }
