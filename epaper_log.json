@@ -3398,5 +3398,22 @@
       "detail": "pdf",
       "timestamp": "2026-12-07T08:56:50Z"
     }
+  },
+  "2026-12-08": {
+    "The Telegraph": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-07T23:16:48Z"
+    },
+    "Anandabazar Patrika": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-07T23:16:49Z"
+    },
+    "The Economic Times": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-07T23:16:50Z"
+    }
   }
 }
