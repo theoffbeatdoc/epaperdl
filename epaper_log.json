@@ -3435,19 +3435,19 @@
   },
   "2026-12-10": {
     "The Telegraph": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-09T21:42:24Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-10T09:57:50Z"
     },
     "Anandabazar Patrika": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-09T21:42:25Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-10T09:58:00Z"
     },
     "The Economic Times": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-09T21:42:26Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-10T09:58:15Z"
     }
   }
 }
