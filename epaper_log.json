@@ -3500,5 +3500,22 @@
       "detail": "date_mismatch_all_candidates",
       "timestamp": "2026-12-13T18:26:20Z"
     }
+  },
+  "2026-12-14": {
+    "The Telegraph": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-14T08:16:20Z"
+    },
+    "Anandabazar Patrika": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-14T08:16:28Z"
+    },
+    "The Economic Times": {
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-14T08:16:42Z"
+    }
   }
 }
