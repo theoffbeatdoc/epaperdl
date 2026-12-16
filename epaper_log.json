@@ -3534,5 +3534,22 @@
       "detail": "fetch_error: HTTPSConnectionPool(host='dailyepaper.in', port=443): Max retries exceeded with url: /economic-times-newspaper-today-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dailyepaper.in', port=443) at 0x764d4ac6ad80>, 'Connection to dailyepaper.in timed out. (connect timeout=60)'))",
       "timestamp": "2026-12-15T05:42:27Z"
     }
+  },
+  "2026-12-16": {
+    "The Telegraph": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-16T01:32:36Z"
+    },
+    "Anandabazar Patrika": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-16T01:32:37Z"
+    },
+    "The Economic Times": {
+      "status": "pending",
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-16T01:32:38Z"
+    }
   }
 }
