@@ -3695,9 +3695,9 @@
       "timestamp": "2026-12-25T03:22:15Z"
     },
     "Anandabazar Patrika": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2026-12-25T03:22:19Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2026-12-25T11:05:02Z"
     },
     "The Economic Times": {
       "status": "sent",
