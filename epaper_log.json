@@ -3707,19 +3707,19 @@
   },
   "2026-12-26": {
     "The Telegraph": {
-      "status": "pending",
-      "detail": "fetch_error: HTTPSConnectionPool(host='dailyepaper.in', port=443): Max retries exceeded with url: /the-telegraph-newspaper-free-download-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dailyepaper.in', port=443) at 0x7f66ebbd2ea0>, 'Connection to dailyepaper.in timed out. (connect timeout=60)'))",
-      "timestamp": "2026-12-25T23:13:14Z"
+      "status": "sent",
+      "detail": "link",
+      "timestamp": "2026-12-26T03:21:43Z"
     },
     "Anandabazar Patrika": {
       "status": "pending",
-      "detail": "fetch_error: HTTPSConnectionPool(host='dailyepaper.in', port=443): Max retries exceeded with url: /anandabazar-patrika-epaper-free-download-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dailyepaper.in', port=443) at 0x7f66ea6902f0>, 'Connection to dailyepaper.in timed out. (connect timeout=60)'))",
-      "timestamp": "2026-12-25T23:14:14Z"
+      "detail": "date_mismatch_all_candidates",
+      "timestamp": "2026-12-26T03:21:47Z"
     },
     "The Economic Times": {
-      "status": "pending",
-      "detail": "fetch_error: HTTPSConnectionPool(host='dailyepaper.in', port=443): Max retries exceeded with url: /economic-times-newspaper-today-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dailyepaper.in', port=443) at 0x7f66ea692a20>, 'Connection to dailyepaper.in timed out. (connect timeout=60)'))",
-      "timestamp": "2026-12-25T23:15:14Z"
+      "status": "sent",
+      "detail": "link",
+      "timestamp": "2026-12-26T03:21:51Z"
     }
   }
 }
