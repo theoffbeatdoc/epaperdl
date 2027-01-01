@@ -3809,19 +3809,19 @@
   },
   "2027-01-01": {
     "The Telegraph": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2027-01-01T02:07:13Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2027-01-01T10:12:43Z"
     },
     "Anandabazar Patrika": {
       "status": "pending",
       "detail": "date_mismatch_all_candidates",
-      "timestamp": "2027-01-01T02:07:14Z"
+      "timestamp": "2027-01-01T10:12:47Z"
     },
     "The Economic Times": {
-      "status": "pending",
-      "detail": "date_mismatch_all_candidates",
-      "timestamp": "2027-01-01T02:07:15Z"
+      "status": "sent",
+      "detail": "pdf",
+      "timestamp": "2027-01-01T10:13:02Z"
     }
   }
 }
